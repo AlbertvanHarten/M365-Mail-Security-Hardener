@@ -1,0 +1,5 @@
+# PowerShell / editor temporary files
+*.tmp
+*.log
+.vscode/
+.idea/
